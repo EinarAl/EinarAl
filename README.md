@@ -1,8 +1,8 @@
 <!-- PROFILE-DATA
-{"repos":8,"commits":399,"prs":21,"loc":28393,"last_updated":"2026-12-18T04:34:44Z","links":["https://github.com/EinarAl","https://monoscript-studio.vercel.app","https://chladni-tuner.vercel.app"]}
+{"repos":8,"commits":399,"prs":21,"loc":28393,"last_updated":"2026-12-19T04:28:11Z","links":["https://github.com/EinarAl","https://monoscript-studio.vercel.app","https://chladni-tuner.vercel.app"]}
 -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EinarAl/EinarAl/main/dark_mode.svg?v=1797568484">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EinarAl/EinarAl/main/light_mode.svg?v=1797568484">
-  <img alt="EinarAl's GitHub profile" src="https://raw.githubusercontent.com/EinarAl/EinarAl/main/light_mode.svg?v=1797568484">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EinarAl/EinarAl/main/dark_mode.svg?v=1797654491">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EinarAl/EinarAl/main/light_mode.svg?v=1797654491">
+  <img alt="EinarAl's GitHub profile" src="https://raw.githubusercontent.com/EinarAl/EinarAl/main/light_mode.svg?v=1797654491">
 </picture>
